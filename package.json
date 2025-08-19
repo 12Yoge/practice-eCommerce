@@ -1,0 +1,32 @@
+{
+  "name": "practice-ecommerce",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev:client": "cd client && npm start",
+    "dev:server": "cd server && npm run dev",
+    "build": "cd client && npm run build",
+    "start": "npm run build && npm run start:prod",
+    "start:prod": "cd server && npm start",
+    "migrate": "cd server && npm run migrate",
+    "install:all": "npm install && cd client && npm install && cd ../server && npm install"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/12Yoge/practice-eCommerce.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/12Yoge/practice-eCommerce/issues"
+  },
+  "homepage": "https://github.com/12Yoge/practice-eCommerce#readme",
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  }
+}
